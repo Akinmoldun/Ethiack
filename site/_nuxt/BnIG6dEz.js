@@ -1,0 +1,2 @@
+import{_ as a,o as s,a as l,b as r,c as p,e,t as c,r as u}from"./UwGxvy1U.js";const _={class:"-mono-1 label"},m={__name:"ButtonSimple",props:{label:{type:String,default:"Button"}},setup(o){const n=u(null);return s(()=>{}),l(()=>{}),(f,t)=>(r(),p("button",{ref_key:"el",ref:n,"data-component":"button-simple"},[t[0]||(t[0]=e("span",{class:"bg"},null,-1)),e("span",_,c(o.label),1)],512))}},i=a(m,[["__scopeId","data-v-2afdd1fb"]]);export{i as B};
+//# sourceMappingURL=BnIG6dEz.js.map

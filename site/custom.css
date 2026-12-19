@@ -1,0 +1,28 @@
+/*
+ * ETHIACK MIRROR - EDITABLE STYLES
+ * ------------------------------------------------------------------
+ * Put your own CSS here. This file loads after the site styles, so
+ * your rules win. See site/custom.js for links, credit and settings.
+ * ------------------------------------------------------------------
+ */
+
+/* "Measured impact, real customers": plain photo behind the cards.
+   It shows when WebGL is off and hides when the WebGL shader runs. */
+.image[data-shader="featuredCards"] .efc-customer-photo {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 0.4s ease;
+}
+
+html.efc-webgl-on .image[data-shader="featuredCards"] .efc-customer-photo {
+  opacity: 0;
+}
+
+/* Put your own styles below this line. */

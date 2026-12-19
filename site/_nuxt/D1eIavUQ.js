@@ -1,0 +1,2 @@
+import{_ as e,b as t,c as n,d as o,u as r,ad as s}from"./UwGxvy1U.js";const c=["aria-label"],l={__name:"ButtonIcon",props:{slug:{type:String,default:"right-arrow-3"},size:{type:String,default:"m"},ariaLabel:{type:String,default:"Learn more"}},setup(a){return(u,i)=>(t(),n("button",{"data-component":"button-icon","aria-label":a.ariaLabel},[o(r(s),{slug:a.slug,size:a.size},null,8,["slug","size"])],8,c))}},_=e(l,[["__scopeId","data-v-3a574939"]]);export{_ as B};
+//# sourceMappingURL=D1eIavUQ.js.map

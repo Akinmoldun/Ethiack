@@ -1,0 +1,2 @@
+import{_ as t,b as s,c as a,f as o,u as c,a6 as n,h as r,n as l}from"./UwGxvy1U.js";const i={__name:"PersonPicture",props:{photo:{type:Object,default:void 0},size:{type:String,default:"small",validator(e){return["xxl","xl","large","medium","small","xs","xxs"].includes(e)}}},setup(e){return(u,m)=>(s(),a("div",{"data-component":"person-picture",class:l(`${e.size}`)},[e.photo?(s(),o(c(n),{key:0,asset:e.photo,sizes:"72px"},null,8,["asset"])):r("",!0)],2))}},d=t(i,[["__scopeId","data-v-c67114e9"]]);export{d as P};
+//# sourceMappingURL=6jkKvRRj.js.map

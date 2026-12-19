@@ -1,0 +1,2 @@
+import{b as t,c as o,e as l}from"./UwGxvy1U.js";const n={xmlns:"http://www.w3.org/2000/svg",fill:"none",viewBox:"0 0 10 8"};function r(s,e){return t(),o("svg",n,[...e[0]||(e[0]=[l("path",{fill:"#000",d:"M9.132 7H8.076V4.3H2.1l2.544 2.544-.672.66L.24 3.772 3.972.04l.672.672L2.1 3.244h5.976v-2.7h1.056z"},null,-1)])])}const c={render:r};export{c as default,r as render};
+//# sourceMappingURL=BLiHmvmt.js.map

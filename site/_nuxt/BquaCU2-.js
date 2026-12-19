@@ -1,0 +1,2 @@
+import{b as l,c as t,e as o}from"./UwGxvy1U.js";const r={xmlns:"http://www.w3.org/2000/svg",fill:"none",viewBox:"0 0 32 32"};function n(s,e){return l(),t("svg",r,[...e[0]||(e[0]=[o("path",{fill:"#98FEB8",d:"m20.237 1.75 1.858 1.859L11.62 14.085 9.76 12.227zM22.116 28.348l-1.901 1.902L9.759 19.794l1.901-1.902zM7.795 14.091l1.912 1.912-1.91 1.91-1.913-1.911zM11.618 14.091l1.912 1.912-1.91 1.91-1.913-1.911z"},null,-1)])])}const c={render:n};export{c as default,n as render};
+//# sourceMappingURL=BquaCU2-.js.map
